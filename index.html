@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulasan Kualitas Cetak & Material | Kemitraan Lanyard Tangerang</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            softBg: '#faf8f5',    // Warm cream soft white
+                            sage: '#8fa89b',      // Soft Sage Green
+                            terracotta: '#d98a6c', // Soft Terracotta Peach
+                            charcoal: '#2d3436',   // Soft Muted Dark
+                            sand: '#e8e1d7',       // Neutral soft outline
+                        }
+                    },
+                    borderRadius: {
+                        'soft': '1.25rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .soft-gradient {
+            background: linear-gradient(135deg, #faf8f5 0%, #f1ebe1 100%);
+        }
+        .blob-shape {
+            border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+        }
+    </style>
+</head>
+<body class="bg-brand-softBg font-sans text-brand-charcoal antialiased selection:bg-brand-sage/20">
+
+    <!-- Header / Navigation navigation-link rule exact context -->
+    <header class="sticky top-0 z-50 w-full bg-brand-softBg/80 backdrop-blur-md border-b border-brand-sand/50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="https://lanyardtangerang.com" class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-brand-sage animate-pulse"></span>
+                <span class="font-serif font-bold text-xl tracking-tight text-brand-charcoal">LanyardTangerang</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-wider uppercase text-brand-charcoal/70">
+                <a href="#analisis-serat" class="hover:text-brand-sage transition">Karakter Bahan</a>
+                <a href="#metode-perbandingan" class="hover:text-brand-sage transition">Uji Tinta</a>
+                <a href="#simulator-interaktif" class="hover:text-brand-sage transition">Eksplorasi</a>
+                <a href="#estimasi-biaya" class="hover:text-brand-sage transition">Rencana Anggaran</a>
+                <a href="#bantuan-faq" class="hover:text-brand-sage transition">Tanya Jawab</a>
+            </nav>
+
+            <div>
+                <a href="https://lanyardtangerang.com" target="_blank" class="px-5 py-2.5 bg-brand-charcoal hover:bg-brand-charcoal/90 text-white rounded-soft text-xs font-medium tracking-wide shadow-sm transition-all flex items-center gap-2">
+                    <span>Situs Utama</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-60"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Area (Elegant Asymmetric Presentation) -->
+    <section class="max-w-6xl mx-auto px-6 pt-12 pb-24 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 bg-brand-sand/40 border border-brand-sand/80 text-brand-charcoal/80 rounded-full text-xs font-medium">
+                ✨ Catatan Analisis Kualitas Aksesoris
+            </div>
+            <h1 class="font-serif font-bold text-4xl sm:text-5xl lg:text-6xl text-brand-charcoal leading-[1.1]">
+                Menyelami Estetika & Ketahanan <span class="italic font-normal text-brand-sage text-serif">Tali Lanyard</span> Modern
+            </h1>
+            <p class="text-brand-charcoal/70 text-base sm:text-lg font-normal leading-relaxed max-w-xl">
+                Sebuah ulasan mendalam mengenai kualitas material, konsistensi warna, dan kenyamanan pemakaian produk identitas korporat yang dihadirkan oleh platform <strong class="text-brand-charcoal font-semibold">Lanyard Tangerang</strong>.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <a href="#simulator-interaktif" class="px-6 py-3 bg-brand-sage hover:bg-brand-sage/90 text-white rounded-soft text-sm font-medium shadow-sm transition-all text-center">
+                    Coba Simulator Warna
+                </a>
+                <a href="https://lanyardtangerang.com" target="_blank" class="px-6 py-3 bg-white hover:bg-brand-softBg text-brand-charcoal border border-brand-sand/80 rounded-soft text-sm font-medium transition-all text-center">
+                    Kunjungi Tautan Resmi
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Visual (Fluid Blob Elements instead of Box Wireframes) -->
+        <div class="lg:col-span-5 flex justify-center relative">
+            <div class="absolute inset-0 bg-brand-sand/30 blob-shape w-72 h-72 mx-auto filter blur-xl opacity-70 -z-10 animate-spin-slow"></div>
+            <div class="bg-white/80 backdrop-blur border border-brand-sand p-8 rounded-soft shadow-sm max-w-sm w-full space-y-6 relative">
+                <div class="flex items-center justify-between border-b border-brand-sand/40 pb-4">
+                    <span class="text-xs font-mono text-brand-charcoal/40">ID RENDER // 0928</span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-brand-terracotta"></span>
+                </div>
+
+                <div class="flex flex-col items-center py-6 bg-brand-softBg rounded-soft relative overflow-hidden">
+                    <div id="hero-ribbon-view" class="w-8 h-32 border-x-4 border-brand-sage bg-white/50 transition-all duration-500 rounded-sm"></div>
+                    <div class="w-4 h-2.5 bg-brand-charcoal/80 rounded-sm mt-1"></div>
+                    <div class="w-2 h-4 border-2 border-t-0 border-brand-charcoal/40 rounded-b-sm"></div>
+                    <div class="w-16 h-20 bg-white border border-brand-sand rounded-md p-2 mt-1 shadow-sm flex flex-col justify-between">
+                        <div class="w-4 h-4 rounded-full bg-brand-sand/50 mx-auto"></div>
+                        <div class="h-1 w-8 bg-brand-charcoal/30 mx-auto rounded-full"></div>
+                        <div class="h-1 w-6 bg-brand-charcoal/20 mx-auto rounded-full"></div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <h3 class="font-serif font-bold text-base text-brand-charcoal">Serat Tisu Premium 2cm</h3>
+                    <p class="text-xs text-brand-charcoal/50 mt-1">Tekstur lembut ramah kulit untuk aktivitas harian</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviewer Profile Segment -->
+    <section id="profil-auditor" class="py-12 bg-white/60 border-y border-brand-sand/40">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
+                <div class="w-16 h-16 rounded-full bg-brand-sand flex items-center justify-center text-brand-charcoal text-xl relative shrink-0">
+                    <i class="fa-solid fa-feather-pointed text-brand-terracotta"></i>
+                </div>
+                <div class="space-y-1">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-2 justify-center sm:justify-start">
+                        <h4 class="font-serif font-bold text-lg text-brand-charcoal">Anindya Kirana</h4>
+                        <span class="text-[11px] font-medium text-brand-sage bg-brand-sage/10 px-2 py-0.5 rounded-full">Pemerhati Visual Perlengkapan Kantor</span>
+                    </div>
+                    <p class="text-sm text-brand-charcoal/70 leading-relaxed">
+                        Fokus melakukan kurasi berkala terhadap aspek kenyamanan, fleksibilitas bahan pelengkap kartu identitas, dan perpaduan palet warna agar serasi dengan pakaian kerja profesional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Material Insights -->
+    <section id="analisis-serat" class="py-20 max-w-6xl mx-auto px-6">
+        <div class="text-center max-w-xl mx-auto mb-16 space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-widest text-brand-sage">Kenyamanan Fisik</span>
+            <h2 class="font-serif font-bold text-3xl text-brand-charcoal">Tiga Elemen Utama Penilaian Mutu</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-soft shadow-sm border border-brand-sand/40 hover:shadow-md hover:border-brand-sand transition-all space-y-4">
+                <div class="w-10 h-10 rounded-full bg-brand-softBg flex items-center justify-center text-brand-sage font-serif font-bold">1</div>
+                <h3 class="font-serif font-bold text-lg text-brand-charcoal">Kelembutan Permukaan</h3>
+                <p class="text-brand-charcoal/70 text-sm leading-relaxed">
+                    Tenunan benang mikro-poliester menghasilkan kerapatan tinggi namun tetap terasa halus saat bersentuhan dengan area leher, mengurangi risiko lecet akibat gesekan konvensional.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-soft shadow-sm border border-brand-sand/40 hover:shadow-md hover:border-brand-sand transition-all space-y-4">
+                <div class="w-10 h-10 rounded-full bg-brand-softBg flex items-center justify-center text-brand-terracotta font-serif font-bold">2</div>
+                <h3 class="font-serif font-bold text-lg text-brand-charcoal">Ketajaman Penyerapan</h3>
+                <p class="text-brand-charcoal/70 text-sm leading-relaxed">
+                    Serat kain menerima perpindahan warna digital secara merata. Menghasilkan kontras detail logo terkecil dengan akurasi tepi yang presisi tanpa ada bagian warna yang tampak berbayang.
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-8 rounded-soft shadow-sm border border-brand-sand/40 hover:shadow-md hover:border-brand-sand transition-all space-y-4">
+                <div class="w-10 h-10 rounded-full bg-brand-softBg flex items-center justify-center text-brand-charcoal/60 font-serif font-bold">3</div>
+                <h3 class="font-serif font-bold text-lg text-brand-charcoal">Kekuatan Aksesoris</h3>
+                <p class="text-brand-charcoal/70 text-sm leading-relaxed">
+                    Pemilihan material plastik pengait ringkas serta klip penahan beban dikerjakan dengan standar rapi, memastikan ketahanan optimal untuk menopang kartu akses maupun kunci harian.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Comparison Section -->
+    <section id="metode-perbandingan" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brand-terracotta">Catatan Cetak</span>
+                    <h2 class="font-serif font-bold text-3xl sm:text-4xl text-brand-charcoal">Eksplorasi Perbedaan Sistem Sublimasi & Sablon</h2>
+                    <p class="text-brand-charcoal/70 text-sm sm:text-base leading-relaxed">
+                        Sistem pewarnaan modern di <a href="https://lanyardtangerang.com" class="text-brand-sage font-medium underline underline-offset-4">Lanyard Tangerang</a> memanfaatkan pemanasan suhu tinggi agar warna menyatu langsung dengan struktur benang dasar kain.
+                    </p>
+                    
+                    <div class="space-y-4 font-normal text-sm text-brand-charcoal/80">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-leaf text-brand-sage mt-1"></i>
+                            <span><strong>Metode Sublimasi:</strong> Menghasilkan warna melimpah tanpa batasan corak, permukaan tetap elastis, tidak kaku, serta aman saat dibersihkan secara berkala.</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-ban text-brand-terracotta mt-1"></i>
+                            <span><strong>Sistem Sablon Lapisan:</strong> Menggunakan pasta pewarna di atas permukaan luar, rentan mengalami retak tipis bila sering tertekuk atau ditarik secara tidak sengaja.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 soft-gradient rounded-soft border border-brand-sand flex justify-center relative overflow-hidden">
+                    <div class="w-full space-y-4">
+                        <div class="h-3 w-1/2 bg-white rounded-full"></div>
+                        <div class="h-3 w-3/4 bg-white/60 rounded-full"></div>
+                        <div class="grid grid-cols-2 gap-4 pt-4">
+                            <div class="p-4 bg-white rounded-soft shadow-sm border border-brand-sand/30">
+                                <span class="block text-xs font-bold text-brand-sage uppercase">Sublimasi</span>
+                                <span class="text-[11px] text-brand-charcoal/60 mt-1 block">Warna Menyatu & Awet</span>
+                            </div>
+                            <div class="p-4 bg-white rounded-soft shadow-sm border border-brand-sand/30">
+                                <span class="block text-xs font-bold text-brand-charcoal/40 uppercase">Sablon</span>
+                                <span class="text-[11px] text-brand-charcoal/60 mt-1 block">Lapisan Timbul Terbatas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE SIMULATOR (Soft Customizer Style) -->
+    <section id="simulator-interaktif" class="py-20 bg-brand-charcoal text-white relative overflow-hidden">
+        <div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-brand-sage/10 filter blur-3xl"></div>
+        <div class="absolute -left-20 -bottom-20 w-80 h-80 rounded-full bg-brand-terracotta/10 filter blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="mb-12 space-y-2 max-w-md">
+                <span class="text-xs font-semibold tracking-widest text-brand-sage uppercase">Ruang Eksplorasi</span>
+                <h2 class="font-serif font-bold text-3xl">Penyelarasan Warna & Komponen</h2>
+                <p class="text-xs text-white/60">Simulasikan keserasian perpaduan warna tali sebelum memulai konsultasi produksi.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Controls Grid -->
+                <div class="lg:col-span-5 bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-soft space-y-6">
+                    <!-- Color Choices -->
+                    <div>
+                        <label class="block text-xs font-medium text-white/70 mb-3">Pilihan Nada Dasar</label>
+                        <div class="flex gap-4" id="soft-color-pickers">
+                            <button onclick="updateSoftWidget('#8fa89b', 'Sage Green')" class="w-7 h-7 rounded-full bg-[#8fa89b] border-2 border-white ring-2 ring-brand-sage transition-all" title="Sage"></button>
+                            <button onclick="updateSoftWidget('#d98a6c', 'Terracotta Peach')" class="w-7 h-7 rounded-full bg-[#d98a6c] border-2 border-transparent hover:border-white transition-all" title="Terracotta"></button>
+                            <button onclick="updateSoftWidget('#4a5568', 'Slate Gray')" class="w-7 h-7 rounded-full bg-[#4a5568] border-2 border-transparent hover:border-white transition-all" title="Slate"></button>
+                            <button onclick="updateSoftWidget('#b8a38a', 'Soft Sand')" class="w-7 h-7 rounded-full bg-[#b8a38a] border-2 border-transparent hover:border-white transition-all" title="Sand"></button>
+                        </div>
+                        <p class="text-xs text-white/50 mt-2 font-mono">Pilihan Terpilih: <span id="soft-color-lbl" class="text-brand-sage font-medium">Sage Green</span></p>
+                    </div>
+
+                    <!-- Size Choices -->
+                    <div>
+                        <label class="block text-xs font-medium text-white/70 mb-3">Ketebalan Ukuran Lebar Tali</label>
+                        <div class="grid grid-cols-3 gap-2 text-xs">
+                            <button onclick="updateSoftWidth('w-6', '1.5 cm', this)" class="py-2 bg-white/10 text-white/80 rounded-full border border-white/10 hover:bg-white/20 transition">1.5cm</button>
+                            <button onclick="updateSoftWidth('w-10', '2.0 cm', this)" class="py-2 bg-brand-sage text-white font-medium rounded-full border border-brand-sage transition">2.0cm</button>
+                            <button onclick="updateSoftWidth('w-14', '2.5 cm', this)" class="py-2 bg-white/10 text-white/80 rounded-full border border-white/10 hover:bg-white/20 transition">2.5cm</button>
+                        </div>
+                    </div>
+
+                    <!-- Accessories Options -->
+                    <div>
+                        <label class="block text-xs font-medium text-white/70 mb-3">Kelengkapan Sambungan Tambahan</label>
+                        <div class="space-y-2 text-xs">
+                            <label class="flex items-center gap-3 p-3 bg-white/5 rounded-soft border border-white/5 cursor-pointer hover:bg-white/10 transition">
+                                <input type="checkbox" id="soft-chk-stopper" checked onchange="toggleSoftPart('soft-node-stopper')" class="w-4 h-4 rounded text-brand-sage bg-white/10 border-white/20 focus:ring-0">
+                                <span>Gunakan Stopper Sambungan Plastik</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-white/5 rounded-soft border border-white/5 cursor-pointer hover:bg-white/10 transition">
+                                <input type="checkbox" id="soft-chk-safety" onchange="toggleSoftPart('soft-node-safety')" class="w-4 h-4 rounded text-brand-sage bg-white/10 border-white/20 focus:ring-0">
+                                <span>Gunakan Pengaman Klip Leher (Safety Breakaway)</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preview Grid Area -->
+                <div class="lg:col-span-7 flex flex-col items-center">
+                    <div class="w-full max-w-sm bg-white text-brand-charcoal p-8 rounded-soft shadow-lg space-y-6 flex flex-col items-center relative">
+                        <div class="w-full flex items-center justify-between text-[11px] text-brand-charcoal/40 border-b border-brand-sand/40 pb-3">
+                            <span>SAMPEL PREVIEW</span>
+                            <i class="fa-solid fa-wand-magic-sparkles text-brand-sage"></i>
+                        </div>
+
+                        <div class="h-64 w-full bg-brand-softBg rounded-soft border border-brand-sand/50 flex flex-col items-center justify-start pt-6 relative overflow-hidden">
+                            <!-- Safety Clip Layer -->
+                            <div id="soft-node-safety" class="hidden absolute top-2 w-6 h-2 bg-brand-charcoal/30 rounded-sm flex items-center justify-center text-[5px] text-white">
+                                SAFETY
+                            </div>
+
+                            <!-- Flexible Ribbon Element representation -->
+                            <div id="soft-strap-element" class="w-10 h-28 border-x-4 border-brand-sage bg-white/80 transition-all duration-300 rounded-sm flex items-center justify-center">
+                                <span class="text-[6px] tracking-widest text-brand-charcoal/30 uppercase font-medium rotate-90">TANGERANG</span>
+                            </div>
+
+                            <!-- Stopper Node representation -->
+                            <div id="soft-node-stopper" class="w-5 h-2.5 bg-brand-charcoal rounded-sm transition-all duration-300"></div>
+
+                            <!-- Small Hook metal -->
+                            <div class="w-2 h-3.5 border-2 border-t-0 border-brand-charcoal/30 rounded-b-sm"></div>
+
+                            <!-- Simulated ID Card Holder Frame -->
+                            <div class="w-12 h-16 bg-white border border-brand-sand rounded-sm p-1 mt-0.5 shadow-sm flex flex-col justify-between items-center">
+                                <div class="w-2 h-2 rounded-full bg-brand-sand"></div>
+                                <div class="w-full h-8 bg-brand-softBg rounded-sm flex items-center justify-center">
+                                    <i class="fa-regular fa-user text-[10px] text-brand-charcoal/30"></i>
+                                </div>
+                                <div class="w-6 h-1 bg-brand-sand rounded-full"></div>
+                            </div>
+                        </div>
+
+                        <div class="text-center text-xs text-brand-charcoal/60 bg-brand-softBg px-4 py-2 rounded-full border border-brand-sand/30 w-full truncate">
+                            Variasi: <span id="soft-summary-text" class="text-brand-charcoal font-medium">Sage Green, 2.0 cm, Stopper</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUDGET PLANNING CALCULATOR -->
+    <section id="estimasi-biaya" class="py-20 max-w-6xl mx-auto px-6">
+        <div class="text-center max-w-xl mx-auto mb-12 space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-widest text-brand-sage">Simulasi Sederhana</span>
+            <h2 class="font-serif font-bold text-3xl text-brand-charcoal">Perkiraan Biaya Berdasarkan Jumlah Kuantitas</h2>
+        </div>
+
+        <div class="bg-white border border-brand-sand/60 rounded-soft p-6 sm:p-10 shadow-sm max-w-3xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                
+                <!-- Inputs Section -->
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-medium text-brand-charcoal/70 mb-2">Jumlah Pesanan (Pcs)</label>
+                        <input type="number" id="soft-input-qty" value="100" min="30" max="5000" oninput="handleSoftQtySync(this.value, 'input')" class="w-full p-3 border border-brand-sand bg-brand-softBg focus:border-brand-sage focus:outline-none font-semibold text-base text-brand-charcoal rounded-soft transition-all">
+                    </div>
+
+                    <div>
+                        <input type="range" id="soft-slider-qty" min="30" max="2000" value="100" step="10" oninput="handleSoftQtySync(this.value, 'slider')" class="w-full h-1 bg-brand-sand appearance-none cursor-pointer accent-brand-sage rounded-full">
+                        <div class="flex justify-between text-[10px] text-brand-charcoal/40 mt-2 font-mono">
+                            <span>30 Pcs</span>
+                            <span>1000 Pcs</span>
+                            <span>2000 Pcs</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <label class="flex items-center justify-between p-3 bg-brand-softBg border border-brand-sand rounded-soft cursor-pointer text-xs text-brand-charcoal/80">
+                            <span>Tambahkan Casing Plastik Pelindung</span>
+                            <input type="checkbox" id="soft-chk-case" onchange="runSoftCostCalculation()" class="w-4 h-4 rounded text-brand-sage bg-white border-brand-sand focus:ring-0">
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Outputs Display Box -->
+                <div class="p-6 bg-brand-softBg border border-brand-sand/60 rounded-soft space-y-4">
+                    <div>
+                        <span class="text-[10px] uppercase tracking-wider text-brand-charcoal/40 block">Estimasi Satuan</span>
+                        <div class="flex items-baseline gap-1">
+                            <span class="text-3xl font-serif font-bold text-brand-sage" id="soft-lbl-unit">Rp 9.500</span>
+                            <span class="text-xs text-brand-charcoal/40">/Pcs</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2 border-t border-brand-sand/60 pt-4 text-xs">
+                        <div class="flex justify-between text-brand-charcoal/60">
+                            <span>Total Akumulasi:</span>
+                            <span class="font-semibold text-brand-charcoal" id="soft-lbl-total">Rp 950.000</span>
+                        </div>
+                        <div class="flex justify-between text-brand-charcoal/60">
+                            <span>Perkiraan Pengerjaan:</span>
+                            <span class="font-semibold text-brand-charcoal" id="soft-lbl-days">3 - 4 Hari Kerja</span>
+                        </div>
+                    </div>
+
+                    <a href="https://lanyardtangerang.com" target="_blank" class="w-full py-2.5 bg-brand-charcoal hover:bg-brand-charcoal/90 text-white font-medium text-xs text-center rounded-soft block shadow-sm transition-all">
+                        Hubungi Admin Situs Resmi
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLEXIBLE ACCORDION FAQ COMPONENTS -->
+    <section id="bantuan-faq" class="py-20 bg-white/40 border-t border-brand-sand/30">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="mb-12 text-center space-y-1">
+                <span class="text-xs font-semibold text-brand-sage uppercase tracking-widest">Informasi Umum</span>
+                <h2 class="font-serif font-bold text-2xl text-brand-charcoal">Pertanyaan Mengenai Detail Layanan</h2>
+            </div>
+
+            <div class="space-y-3" id="soft-faq-group">
+                <!-- Row 1 -->
+                <div class="border border-brand-sand/60 rounded-soft bg-white overflow-hidden transition-all">
+                    <button onclick="toggleSoftAccordionRow(1)" class="w-full p-5 text-left flex justify-between items-center hover:bg-brand-softBg/50 font-serif font-bold text-sm sm:text-base text-brand-charcoal">
+                        <span>Berapakah resolusi file desain yang disarankan?</span>
+                        <span id="soft-chevron-1" class="text-brand-charcoal/40 transition-transform duration-300"><i class="fa-solid fa-chevron-down text-xs"></i></span>
+                    </button>
+                    <div id="soft-body-1" class="hidden px-5 pb-5 text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed pt-2 border-t border-brand-softBg">
+                        File berbasis format vektor seperti PDF, AI, atau CDR sangat direkomendasikan agar detail logo terkecil tetap tajam saat dicetak. Tim dari <a href="https://lanyardtangerang.com" class="text-brand-sage font-semibold underline underline-offset-2">Lanyard Tangerang</a> bersedia membantu memeriksa kesiapan file Anda terlebih dahulu.
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="border border-brand-sand/60 rounded-soft bg-white overflow-hidden transition-all">
+                    <button onclick="toggleSoftAccordionRow(2)" class="w-full p-5 text-left flex justify-between items-center hover:bg-brand-softBg/50 font-serif font-bold text-sm sm:text-base text-brand-charcoal">
+                        <span>Apakah ada batas minimum jumlah pesanan produk?</span>
+                        <span id="soft-chevron-2" class="text-brand-charcoal/40 transition-transform duration-300"><i class="fa-solid fa-chevron-down text-xs"></i></span>
+                    </button>
+                    <div id="soft-body-2" class="hidden px-5 pb-5 text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed pt-2 border-t border-brand-softBg">
+                        Batas minimum pemesanan standar (MOQ) untuk mendapatkan efisiensi biaya cetak terintegrasi yaitu sebanyak **30 unit (pcs)** untuk satu ragam variasi motif dasar desain.
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="border border-brand-sand/60 rounded-soft bg-white overflow-hidden transition-all">
+                    <button onclick="toggleSoftAccordionRow(3)" class="w-full p-5 text-left flex justify-between items-center hover:bg-brand-softBg/50 font-serif font-bold text-sm sm:text-base text-brand-charcoal">
+                        <span>Apakah warna cetakan bisa menyesuaikan identitas brand kami?</span>
+                        <span id="soft-chevron-3" class="text-brand-charcoal/40 transition-transform duration-300"><i class="fa-solid fa-chevron-down text-xs"></i></span>
+                    </button>
+                    <div id="soft-body-3" class="hidden px-5 pb-5 text-xs sm:text-sm text-brand-charcoal/70 leading-relaxed pt-2 border-t border-brand-softBg">
+                        Tentu saja. Penerapan metode transfer warna digital modern mampu mereproduksi ragam kombinasi warna, termasuk paduan gradasi halus, secara tepat sesuai acuan panduan identitas visual korporat Anda.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER (Soft, Clean and Spacious) -->
+    <section class="max-w-6xl mx-auto px-6 pb-20">
+        <div class="soft-gradient p-10 sm:p-16 rounded-soft text-center border border-brand-sand/70 relative overflow-hidden shadow-sm">
+            <div class="max-w-xl mx-auto space-y-6 relative z-10">
+                <h2 class="font-serif font-bold text-2xl sm:text-4xl text-brand-charcoal">Lengkapi Kebutuhan Tali Identitas Anda Secara Mudah</h2>
+                <p class="text-brand-charcoal/60 text-xs sm:text-sm leading-relaxed">Nikmati kombinasi proses pengerjaan yang terjadwal rapi, material bertekstur nyaman, serta layanan pengiriman menyeluruh untuk area Tangerang dan sekitarnya.</p>
+                
+                <div class="pt-2">
+                    <a href="https://lanyardtangerang.com" target="_blank" class="inline-block px-6 py-3 bg-brand-charcoal hover:bg-brand-charcoal/90 text-white rounded-soft text-xs font-semibold uppercase tracking-wider shadow-sm transition-all">
+                        Hubungi Kontak Layanan Tangerang
+                    </a>
+                </div>
+
+                <!-- Network link inclusion policy alignment -->
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Footer Area -->
+    <footer class="bg-brand-charcoal text-white/40 py-10 text-center text-xs border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-6 space-y-2">
+            <p class="text-white/60">&copy; 2026 LanyardTangerang Review Portal. Semua Hak Dilindungi.</p>
+            <p class="max-w-xl mx-auto text-white/30 text-[11px]">Halaman informasi independen ini dirancang sebagai panduan ulasan teknis spesifikasi material cetak untuk kebutuhan perlengkapan identitas instansi.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE CONTROL SCRIPTS -->
+    <script>
+        // --- 1. SIMULATOR LOGIC CONTROL ---
+        let selectedHexHex = '#8fa89b';
+        let selectedWidthStrLabel = '2.0 cm';
+
+        function updateSoftWidget(hexColorVal, descriptiveName) {
+            selectedHexHex = hexColorVal;
+            
+            // Visual element border adjustment
+            const mainRibbon = document.getElementById('soft-strap-element');
+            const heroRibbon = document.getElementById('hero-ribbon-view');
+            if(mainRibbon) mainRibbon.style.borderColor = hexColorVal;
+            if(heroRibbon) heroRibbon.style.borderColor = hexColorVal;
+            
+            // Text values updates
+            document.getElementById('soft-color-lbl').innerText = descriptiveName;
+            
+            // Highlight selector outline change
+            const selectionButtons = document.querySelectorAll('#soft-color-pickers button');
+            selectionButtons.forEach(btn => {
+                if (btn.title === descriptiveName.split(' ')[0]) {
+                    btn.className = "w-7 h-7 rounded-full border-2 border-white ring-2 ring-brand-sage transition-all";
+                } else {
+                    btn.className = "w-7 h-7 rounded-full border-2 border-transparent hover:border-white transition-all";
+                }
+            });
+            
+            rebuildSoftSummaryText();
+        }
+
+        function updateSoftWidth(widthClassName, displayLabelText, triggeredHtmlNode) {
+            const ribbonContainerElement = document.getElementById('soft-strap-element');
+            if(ribbonContainerElement) {
+                ribbonContainerElement.classList.remove('w-6', 'w-10', 'w-14');
+                ribbonContainerElement.classList.add(widthClassName);
+                selectedWidthStrLabel = displayLabelText;
+            }
+
+            // Sync structural selection state visual presentation
+            const targetSiblings = triggeredHtmlNode.parentElement.children;
+            for(let singleNode of targetSiblings) {
+                singleNode.className = "py-2 bg-white/10 text-white/80 rounded-full border border-white/10 hover:bg-white/20 transition";
+            }
+            triggeredHtmlNode.className = "py-2 bg-brand-sage text-white font-medium rounded-full border border-brand-sage transition";
+
+            rebuildSoftSummaryText();
+        }
+
+        function toggleSoftPart(elementIdValue) {
+            const domTargetNode = document.getElementById(elementIdValue);
+            if (domTargetNode) {
+                domTargetNode.classList.toggle('hidden');
+            }
+            rebuildSoftSummaryText();
+        }
+
+        function rebuildSoftSummaryText() {
+            const currentActiveColorText = document.getElementById('soft-color-lbl').innerText;
+            const isStopperActive = !document.getElementById('soft-node-stopper').classList.contains('hidden');
+            const isSafetyActive = !document.getElementById('soft-node-safety').classList.contains('hidden');
+
+            let labelsStack = [];
+            if (isStopperActive) labelsStack.push("Stopper");
+            if (isSafetyActive) labelsStack.push("Safety Breakaway");
+            if (labelsStack.length === 0) labelsStack.push("Kait Standar");
+
+            document.getElementById('soft-summary-text').innerText = `${currentActiveColorText}, Lebar ${selectedWidthStrLabel}, ${labelsStack.join(' + ')}`;
+        }
+
+        // Run default initialization variables states
+        updateSoftWidget('#8fa89b', 'Sage Green');
+
+        // --- 2. COST MATRIX LOGIC CONTROL ---
+        function runSoftCostCalculation() {
+            const qtyInputField = document.getElementById('soft-input-qty');
+            const isCaseChecked = document.getElementById('soft-chk-case').checked;
+
+            let numericQty = parseInt(qtyInputField.value) || 30;
+            if (numericQty < 30) numericQty = 30;
+
+            // Simple scaling matrix algorithm logic rules
+            let singleBaseCost = 12000;
+            if (numericQty >= 50 && numericQty < 100) singleBaseCost = 10500;
+            else if (numericQty >= 100 && numericQty < 500) singleBaseCost = 9500;
+            else if (numericQty >= 500 && numericQty < 1000) singleBaseCost = 8500;
+            else if (numericQty >= 1000) singleBaseCost = 7500;
+
+            if (isCaseChecked) {
+                singleBaseCost += 3000;
+            }
+
+            const totalAccumulatedCost = numericQty * singleBaseCost;
+
+            let estimatedDaysLabel = "3 - 4 Hari Kerja";
+            if (numericQty > 1000) estimatedDaysLabel = "5 - 7 Hari Kerja";
+            else if (numericQty < 100) estimatedDaysLabel = "2 - 3 Hari Kerja";
+
+            // Repopulate DOM text container outputs values
+            document.getElementById('soft-lbl-unit').innerText = formatCurrencyIndo(singleBaseCost);
+            document.getElementById('soft-lbl-total').innerText = formatCurrencyIndo(totalAccumulatedCost);
+            document.getElementById('soft-lbl-days').innerText = estimatedDaysLabel;
+        }
+
+        function handleSoftQtySync(currentValueRaw, dynamicSourceTrigger) {
+            const inputElementField = document.getElementById('soft-input-qty');
+            const sliderControlElement = document.getElementById('soft-slider-qty');
+            let conversionInt = parseInt(currentValueRaw) || 30;
+
+            if (dynamicSourceTrigger === 'slider') {
+                inputElementField.value = conversionInt;
+            } else {
+                if (conversionInt > 2000) sliderControlElement.value = 2000;
+                else if (conversionInt < 30) sliderControlElement.value = 30;
+                else sliderControlElement.value = conversionInt;
+            }
+            runSoftCostCalculation();
+        }
+
+        function formatCurrencyIndo(integerRawInput) {
+            return "Rp " + integerRawInput.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+
+        // Run default calculations startup cycle triggers
+        runSoftCostCalculation();
+
+        // --- 3. ACCORDION CONTROL TOGGLE LOGIC ---
+        function toggleSoftAccordionRow(rowIdentifier) {
+            const targetBodyBlock = document.getElementById(`soft-body-${rowIdentifier}`);
+            const chevronIconElement = document.getElementById(`soft-chevron-${rowIdentifier}`);
+
+            if (targetBodyBlock.classList.contains('hidden')) {
+                targetBodyBlock.classList.remove('hidden');
+                chevronIconElement.classList.add('rotate-180');
+            } else {
+                targetBodyBlock.classList.add('hidden');
+                chevronIconElement.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body>
+</html>
